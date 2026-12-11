@@ -144,7 +144,7 @@ const Index = () => {
                 left={0}
                 w="100%"
                 h="100%"
-                bg="rgba(19, 19, 19, 0.74)" // Semi-transparent black overlay
+                bg="rgba(19, 19, 19, 0.24)" // Semi-transparent black overlay
                 display={{ base: "block", md: "block", lg: "none" }} // Only show on md and above
                 borderRadius="sm"
               />
