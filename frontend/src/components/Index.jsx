@@ -35,7 +35,6 @@ const Index = () => {
     error: projectError } = useGetProjectsQuery(query)
 
     const projects = data?.ids?.map(id => data.entities[id]) || [];
-    console.log(data, projects)
 
   const projectsList = useMemo(() => {
     if (isProjectLoading) return <Loader />
